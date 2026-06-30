@@ -1,0 +1,51 @@
+---
+title: "Projects"
+subtitle: "Green Climate Fund project evaluations"
+page-layout: article
+---
+
+As part of my research on MEAL frameworks in climate finance, I have conducted detailed evaluations of the following Green Climate Fund (GCF) mitigation projects in India and Bangladesh. Each evaluation examines the gap between the project's stated monitoring and evaluation design and its observed implementation.
+
+::: {.project-entry}
+<span class="project-id">FP081</span>
+
+**Solar Rooftop Investment Program — India**
+
+Evaluation of GCF-financed rooftop solar investment, examining results-measurement design against implementation realities, with attention to additionality and co-financing structures.
+:::
+
+::: {.project-entry}
+<span class="project-id">FP164</span>
+
+**Mitigation Project Evaluation**
+
+Analysis of monitoring and evaluation design within this GCF-funded mitigation initiative, assessing alignment between accountability mechanisms and on-the-ground outcomes.
+:::
+
+::: {.project-entry}
+<span class="project-id">FP186</span>
+
+**India E-Mobility Financing Program**
+
+Evaluation of the GCF's e-mobility financing facility in India, focusing on emissions-reduction measurement methodology and the robustness of its MEAL framework.
+:::
+
+::: {.project-entry}
+<span class="project-id">FP241</span>
+
+**Indian MSMEs Resource Efficiency Program**
+
+Assessment of a GCF-financed facility supporting resource efficiency among Indian micro, small, and medium enterprises, with focus on evaluation design at the financial-intermediary level.
+:::
+
+::: {.project-entry}
+<span class="project-id">SAP037</span>
+
+**Avaana Sustainability Fund — India**
+
+Evaluation of this GCF-backed sustainability fund's investment and results-tracking architecture, examining how fund-level MEAL commitments translate to portfolio-company outcomes.
+:::
+
+<br>
+
+These evaluations inform my manuscript on MEAL framework shortcomings in GCF-funded mitigation projects, currently targeting *Mitigation and Adaptation Strategies for Global Change* (see [Publications](publications.qmd)).

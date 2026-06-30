@@ -1,0 +1,53 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "S M Shariful Islam"
+  description: "Researcher in development policy, climate finance, and public administration"
+  site-url: "https://sharifscholar.github.io"
+  favicon: favicon.ico
+  navbar:
+    background: light
+    pinned: true
+    left:
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: projects.qmd
+        text: Projects
+      - href: teaching.qmd
+        text: Teaching
+      - href: cv.qmd
+        text: CV
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: envelope
+        href: mailto:your.email@wmich.edu
+      - icon: linkedin
+        href: https://www.linkedin.com/in/yourprofile
+      - icon: mortarboard-fill
+        href: https://scholar.google.com
+
+  page-footer:
+    border: false
+    left: "© 2026 S M Shariful Islam"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme:
+      light: cosmo
+    css: styles.css
+    toc: false
+    page-layout: full
+    fontsize: 1.05em
+    linkcolor: "#4a7c6e"
+    mainfont: "Georgia, serif"
+
+execute:
+  freeze: auto

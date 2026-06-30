@@ -1,0 +1,64 @@
+---
+title: "S M Shariful Islam"
+subtitle: "Researcher in Development Policy · Climate Finance · Public Administration"
+page-layout: article
+---
+
+::: {.hero-meta}
+Kalamazoo, Michigan, USA &nbsp;·&nbsp; Western Michigan University &nbsp;·&nbsp; Department of Political Science
+:::
+
+I am a Graduate Teaching Assistant in the Department of Political Science at Western Michigan University, completing a Master of International Development Administration (MIDA) with a 3.75 GPA. My research sits at the intersection of political economy, climate finance, and public administration reform, with a regional focus on South Asia.
+
+I hold an MEcon in Development Economics (4.0 GPA) and a BBA in Finance from the University of Dhaka, where I built a foundation in quantitative and institutional analysis before moving into policy-oriented political science research in the United States.
+
+My current work examines Monitoring, Evaluation, Accountability, and Learning (MEAL) frameworks in Green Climate Fund (GCF) mitigation projects across India and Bangladesh, supervised by Dr. Hega. I am also pursuing a Graduate Certificate in Climate Change Policy and Management at WMU (Spring 2027 entry) and am preparing PhD applications for Fall 2027, focused on evaluation methods, climate governance, and state capacity.
+
+::: {.stat-grid}
+::: {.stat-box}
+::: {.stat-num}
+3.75
+:::
+::: {.stat-label}
+MIDA GPA, WMU
+:::
+:::
+
+::: {.stat-box}
+::: {.stat-num}
+4.0
+:::
+::: {.stat-label}
+MEcon GPA, Dhaka
+:::
+:::
+
+::: {.stat-box}
+::: {.stat-num}
+4
+:::
+::: {.stat-label}
+Peer-reviewed papers
+:::
+:::
+
+::: {.stat-box}
+::: {.stat-num}
+5
+:::
+::: {.stat-label}
+GCF projects analyzed
+:::
+:::
+:::
+
+## Research interests
+
+State capacity and institutional reform · Labor governance and occupational safety · Climate finance effectiveness · Program evaluation (MEAL frameworks) · Public administration downsizing and austerity · South Asian political economy
+
+## Quick links
+
+- [Publications](publications.qmd) — four peer-reviewed papers, one manuscript in progress
+- [Projects](projects.qmd) — detailed GCF project evaluations
+- [CV](cv.qmd) — full academic and professional history
+- [Contact](contact.qmd) — get in touch about collaboration or PhD inquiries

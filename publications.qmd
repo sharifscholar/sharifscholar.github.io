@@ -1,0 +1,37 @@
+---
+title: "Publications"
+subtitle: "Peer-reviewed articles and manuscripts in progress"
+page-layout: article
+---
+
+::: {.pub-entry}
+**1. State Capacity and Textile Labor Safety: A Comparative Study of Bangladesh and Pakistan**
+<span class="status-badge status-published">Published</span>
+
+Peer-reviewed journal article examining how differences in regulatory and administrative capacity shape labor safety outcomes in the textile sectors of Bangladesh and Pakistan.
+:::
+
+::: {.pub-entry}
+**2. State Capacity and Textile Sector Growth: Bangladesh and Sri Lanka Compared**
+<span class="status-badge status-published">Published</span>
+
+Peer-reviewed journal article comparing institutional capacity and its relationship to textile sector growth trajectories in Bangladesh and Sri Lanka.
+:::
+
+::: {.pub-entry}
+**3. Greek Public Administration Downsizing, 2009–2018: Institutional Capacity and Reform Outcomes**
+<span class="status-badge status-published">Published</span>
+
+Peer-reviewed journal article analyzing the effects of sustained fiscal austerity on Greek bureaucratic capacity and public service delivery between 2009 and 2018.
+:::
+
+::: {.pub-entry}
+**4. MEAL Frameworks and Climate Finance Effectiveness: Evidence from GCF Mitigation Projects in India and Bangladesh**
+<span class="status-badge status-progress">Abstract Accepted</span>
+
+Targeting *Mitigation and Adaptation Strategies for Global Change*. Examines shortcomings in Monitoring, Evaluation, Accountability, and Learning frameworks across Green Climate Fund-financed mitigation projects. Full manuscript submission due December 31, 2026.
+:::
+
+<br>
+
+See the [Projects](projects.qmd) page for detailed analysis of the individual GCF projects underlying this research.

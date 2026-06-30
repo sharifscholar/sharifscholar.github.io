@@ -1,0 +1,19 @@
+---
+title: "Teaching"
+subtitle: "Graduate teaching and instructional experience"
+page-layout: article
+---
+
+::: {.timeline-entry}
+**Graduate Teaching Assistant — PSCI 2400, Introduction to Political Science**
+*Western Michigan University, Department of Political Science · 2024–Present*
+
+Support undergraduate instruction for PSCI 2400. Responsibilities include managing gradebooks, designing and grading quiz assessments, providing structured student feedback, and assisting with general course administration. Spring 2026 section supervised by Dr. Hega.
+:::
+
+::: {.timeline-entry}
+**Graduate Coursework — EMR 6420: Evaluation I: Theory, Methods, and Program Evaluation**
+*Western Michigan University, with Dr. Gary Miron · Summer II 2025*
+
+Completed advanced coursework in program evaluation theory and applied methods, developing frameworks for assessing development and policy interventions that now inform my GCF project evaluation work.
+:::

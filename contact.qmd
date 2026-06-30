@@ -1,0 +1,15 @@
+---
+title: "Contact"
+subtitle: ""
+page-layout: article
+---
+
+I welcome inquiries about research collaboration, PhD program discussions, and conversations on climate governance, evaluation methods, or South Asian political economy.
+
+**Email:** [your.email@wmich.edu](mailto:your.email@wmich.edu)
+
+**Institution:** Department of Political Science, Western Michigan University, Kalamazoo, MI
+
+**LinkedIn:** [linkedin.com/in/yourprofile](https://www.linkedin.com/in/yourprofile)
+
+**Google Scholar:** [scholar.google.com](https://scholar.google.com)

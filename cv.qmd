@@ -1,0 +1,55 @@
+---
+title: "Curriculum Vitae"
+subtitle: ""
+page-layout: article
+---
+
+<p><a href="cv.pdf" target="_blank"><strong>Download full CV (PDF)</strong></a></p>
+
+<div class="section-divider"></div>
+
+## Education
+
+::: {.timeline-entry}
+**Master of International Development Administration (MIDA)**
+*Western Michigan University, Kalamazoo, MI · 2024–Present*
+
+GPA: 3.75. Focus: climate finance, program evaluation, public administration reform. Graduate Certificate in Climate Change Policy and Management (Spring 2027, in progress).
+:::
+
+::: {.timeline-entry}
+**Master of Economics (MEcon) — Development Economics**
+*University of Dhaka, Bangladesh*
+
+GPA: 4.0.
+:::
+
+::: {.timeline-entry}
+**Bachelor of Business Administration (BBA) — Finance**
+*University of Dhaka, Bangladesh*
+
+GPA: 3.19.
+:::
+
+## Experience
+
+::: {.timeline-entry}
+**Graduate Teaching Assistant**, Department of Political Science
+*Western Michigan University · 2024–Present*
+:::
+
+::: {.timeline-entry}
+**Independent Researcher**, PSCI 7100 (supervised by Dr. Hega)
+*Western Michigan University · Ongoing*
+:::
+
+## Publications
+
+See the full [Publications](publications.qmd) page for all four peer-reviewed papers and manuscript details.
+
+## Awards and honors
+
+- Graduate Teaching Assistantship, Western Michigan University (2024–Present)
+- Perfect academic record — 4.0 GPA, MEcon, University of Dhaka
+- Abstract acceptance, *Mitigation and Adaptation Strategies for Global Change* (2026)
+- Graduate Certificate candidacy, Climate Change Policy and Management, WMU (Spring 2027)

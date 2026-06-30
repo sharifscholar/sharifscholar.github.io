@@ -1,0 +1,23 @@
+---
+title: "Research"
+subtitle: "Core themes and ongoing inquiry"
+page-layout: article
+---
+
+My research investigates how state capacity, institutional design, and financing mechanisms shape development outcomes, with particular attention to labor governance and climate finance in South Asia.
+
+## State capacity and institutional reform
+
+I examine how variation in administrative and regulatory capacity across South Asian states affects outcomes in labor safety and industrial growth. This work compares Bangladesh against Pakistan and Sri Lanka to isolate the institutional factors — rather than purely economic ones — that explain divergent trajectories in the textile sector.
+
+## Climate finance effectiveness
+
+My active research evaluates Green Climate Fund (GCF) mitigation projects in India and Bangladesh, focusing on gaps between stated Monitoring, Evaluation, Accountability, and Learning (MEAL) frameworks and their implementation in practice. See the [Projects](projects.qmd) page for individual project analyses.
+
+## Public administration reform
+
+My comparative work on Greek public administration downsizing (2009–2018) examines how fiscal austerity reshapes bureaucratic capacity, and what that implies for service delivery and institutional resilience during prolonged retrenchment.
+
+## Methodological approach
+
+My work draws on comparative case analysis, program evaluation theory (informed by coursework with Dr. Gary Miron at WMU), and document-based institutional analysis. I am developing facility with quantitative evaluation methods as part of ongoing PhD preparation.
