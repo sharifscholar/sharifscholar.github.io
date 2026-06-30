@@ -1,0 +1,106 @@
+body {
+  color: #2d3748;
+  line-height: 1.75;
+}
+
+.navbar-title {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+h1, h2, h3 {
+  color: #1e2a38;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+h1.title {
+  font-size: 2.2rem;
+  margin-bottom: 0.3rem;
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 1.1rem;
+}
+
+a {
+  color: #4a7c6e;
+}
+
+a:hover {
+  color: #2f3f52;
+}
+
+.hero-meta {
+  color: #6b7280;
+  font-size: 0.92rem;
+  margin: 1rem 0 1.5rem 0;
+}
+
+.section-divider {
+  border-top: 1px solid #e2e1dc;
+  margin: 2.5rem 0;
+}
+
+.pub-entry, .project-entry, .timeline-entry {
+  border-bottom: 1px solid #e2e1dc;
+  padding: 1.3rem 0;
+}
+
+.pub-entry:last-child, .project-entry:last-child, .timeline-entry:last-child {
+  border-bottom: none;
+}
+
+.status-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 2px 10px;
+  border-radius: 4px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.status-published {
+  background: #e8f0ed;
+  color: #2f5f4e;
+}
+
+.status-progress {
+  background: #fff3e0;
+  color: #b15b00;
+}
+
+.project-id {
+  font-family: Georgia, serif;
+  font-size: 0.8rem;
+  color: #9ca3af;
+  letter-spacing: 0.03em;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.stat-box {
+  background: #f4f3ef;
+  border: 1px solid #e2e1dc;
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+}
+
+.stat-num {
+  font-size: 1.6rem;
+  color: #1e2a38;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.82rem;
+  color: #6b7280;
+  margin-top: 4px;
+}
